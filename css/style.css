@@ -103,7 +103,7 @@ main {
 }
 
 .section-read {
-    font-size: clamp(28px, 3.5vw, 40px);
+    font-size: clamp(27px, 3.5vw, 40px);
     font-weight: 800;
     letter-spacing: 0.04em;
     line-height: 1.5;
