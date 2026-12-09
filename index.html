@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="やりたいことを後回しせず、始める一歩を軽くして今日の行動に変えていく、習慣化アプリ「hibi（ヒビ）」">
+    <title>hibi（ヒビ） |「やった」に変えていく習慣化アプリ </title>
+    <!-- OGP -->
+    <meta property="og:title" content="hibi（ヒビ）" />
+    <meta property="og:description" content="やりたいことを後回しせず、始める一歩を軽くして今日の行動に変えていく、習慣化アプリ「hibi（ヒビ）」" />
+    <meta property="og:image" content="https://hibi-diary.com/img/ogp.png" />
+    <meta property="og:url" content="https://hibi-diary.com/" />
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&family=Poppins:wght@400;700&display=swap"
+        rel="stylesheet">
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/style.css">
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
+    <!-- inview -->
+    <script type="text/javascript" src="js/jquery.inview.min.js"></script>
+    <!-- Font Awesome -->
+    <script src="https://kit.fontawesome.com/2abdc1e923.js" crossorigin="anonymous"></script>
+    <!-- Favicon -->
+    <link rel="icon" href="img/favicon/favicon.ico" sizes="32x32">
+    <link rel="icon" href="img/favicon/icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="img/favicon/apple-touch-icon.png">
+    <link rel="manifest" href="img/favicon/manifest.webmanifest">
+    <!-- anime.js -->
+    <script src="https://cdn.jsdelivr.net/npm/animejs@3.2.1/lib/anime.min.js"></script>
+
+</head>
+
+<body id="top">
+    <header class="header">
+        <div class="header-inner">
+            <div class="header-logo">
+                <a href="#top"><img src="./img/logo-symbol.svg" alt="hibi" draggable="false"></a>
+            </div>
+
+            <nav class="header-nav">
+                <ul class="header-list">
+                    <li><a href="#about">hibiとは</a></li>
+                    <li><a href="#how">使い方</a></li>
+                    <li><a href="#features">できること</a></li>
+                </ul>
+                <a href="#top" class="header-cta">hibiをはじめる<i class="fa-solid fa-arrow-right"></i></a>
+            </nav>
+        </div>
+    </header>
+
+
+    <main>
+
+        <div class="hero-bg">
+            <section class="hero">
+                <div class="hero-inner">
+                    <div class="hero-logo"><img src="img/logo-type.svg" alt="hibiのロゴ" draggable="false"></div>
+                    <div class="hero-text">
+                        <h1><span class="line"><span class="first-bracket">「</span>あとでやろう」 を、</span><br>
+                            <span class="line"><span class="first-bracket">「</span>やった」
+                                に変えていく。</span>
+                        </h1>
+                        <p class="hero-catchcopy">
+                            やりたいことを、今日のひとつに。<br>
+                            選ぶ・記録する・振り返るを、やさしくつなぐ<br>習慣サポートアプリ。
+                        </p>
+                    </div>
+                    <div class="hero-cta">
+                        <a href="#top">hibiをはじめる<i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="hero-visual-wrapper">
+                    <svg id="shapes" viewBox="0 0 950 1051" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="shape_grad" x1="684" y1="621.03" x2="111.86" y2="140.95" gradientUnits="userSpaceOnUse">
+                                <stop offset="0" stop-color="#655b98" />
+                                <stop offset="1" stop-color="#ffded2" />
+                            </linearGradient>
+                        </defs>
+                        <path id="hibi-shape" fill="url(#shape_grad)" d="M279.85,860.34c-16.06-3.22-30.91-9.5-43.76-19.44-53.12-41.08-72.22-144.11-115.24-231.17C78.38,522.59,12.01,452.06,1.41,374.21c-10.09-77.88,35.04-162.51,98.77-207.91,63.74-45.36,145.49-51.5,209.22-74.18,56.23-20.19,73.74-43.59,145.07-72.84,137.35-49.78,266.88-2.78,354.07,136.61,38.78,61.94,56.31,143.48,40.9,215.26-14.85,71.11-62.12,132.47-108.86,178.46-46.72,45.98-92.93,77.27-139.13,122.66-45.65,45.98-91.85,106.09-158.77,147.17-50.3,31.13-112.52,51.01-162.82,40.92v-.02Z" />
+                    </svg>
+                    <img class="hero-img" src="img/fv.png" alt="起動画面と時間計測画面のスマホモックアップ" draggable="false">
+                </div>
+            </section>
+        </div>
+
+        <section class="about" id="about">
+            <div class="about-inner section-inner">
+                <div class="about-visual show">
+                    <img class="human-shape" src="./img/shape01.svg" alt="">
+                    <img class="human-img" src="./img/human01.png" alt="オレンジ色の服を着た考える女性" draggable="false">
+                </div>
+                <div class="about-inner-text">
+                    <h2 class="section-title">ABOUT HIBI</h2>
+                    <h3 class="section-read">やりたいことはあるのに、<br>今日も後回し。</h3>
+                    <p class="section-text">仕事や家事、連絡や予定。毎日をこなしているうちに、読書や勉強、運動など、自分のためにやりたかったことはつい後回しになってしまう・・・</p>
+                    <p class="about-benefit">hibiは、やることを増やすのではなく、今の自分が取り組む「今日のひとつ」を選びやすくします。</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="how" id="how">
+            <img class="how-shape how-shape-top" src="./img/step-shape-03.svg" alt="">
+            <img class="how-shape how-shape-bottom" src="./img/step-shape-02.svg" alt="">
+            <div class="how-inner section-inner">
+                <div class="how-inner-text">
+                    <h2 class="section-title">HOW IT WORKS</h2>
+                    <h3 class="section-read">今日のひとつが、<br>習慣になるまで。</h3>
+                    <p class="section-text">やることを決めるところから、できたことを見返すところまで。<br>hibiなら、3つのステップで続けられます。</p>
+                </div>
+
+                <ol class="steps">
+                    <li class="step-card show">
+                        <div class="step-mark step-mark-orange">01</div>
+                        <p class="step-label">CHOOSE</p>
+                        <h4 class="step-read">今日のひとつを選ぶ</h4>
+                        <p class="step-text">登録した習慣の中から、今日取り組むものを選びます。今の気分や使える時間に合わせて、ひとつだけで大丈夫です。</p>
+                    </li>
+                    <li class="step-card show">
+                        <div class="step-mark step-mark-green">02</div>
+                        <p class="step-label">RECORD</p>
+                        <h4 class="step-read">自分に合う方法で残す</h4>
+                        <p class="step-text">時間・回数・完了から、行動に合う記録方法を選択。入力の負担を減らして、終わった直後に残せます。</p>
+                    </li>
+                    <li class="step-card show">
+                        <div class="step-mark step-mark-blue">03</div>
+                        <p class="step-label">REVIEW</p>
+                        <h4 class="step-read">できたことを見返す</h4>
+                        <p class="step-text">できた日はカレンダーに残り、週ごとのペースも確認できます。完璧さではなく、積み重ねが見えてきます。</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <section class="features" id="features">
+            <div class="features-inner section-inner">
+                <div class="features-inner-text">
+                    <h2 class="section-title">FEATURES</h2>
+                    <h3 class="section-read">無理なく続けるための、<br>4つの機能。</h3>
+                    <p class="section-text">始める前の迷いを減らし、取り組んだ後の小さな変化まで残します。</p>
+                </div>
+
+                <div class="features-grid">
+                    <div class="features-card feature-yellow">
+                        <div class="features-card-copy">
+                            <p class="features-card-number">01</p>
+                            <h4 class="features-card-read">今日やることを、<br>すぐ選べる</h4>
+                            <p class="features-card-text">登録した習慣を、起動後すぐに一覧表示。迷う時間を減らし、今できることから始められます。</p>
+                        </div>
+                        <img class="show show-up" src="./img/feature01.png" alt="今日取り組む習慣を選ぶ画面" draggable="false">
+                    </div>
+                    <div class="features-card feature-green">
+                        <div class="features-card-copy">
+                            <p class="features-card-number">02</p>
+                            <h4 class="features-card-read">好きな方法で、<br>記録できる</h4>
+                            <p class="features-card-text">勉強は時間、筋トレは回数、単発の行動は完了で記録。内容に合わせて、記録方法を選べます。</p>
+                        </div>
+                        <img class="feature-img-02 show show-up" src="./img/feature02.png" alt="時間と完了で習慣を記録する画面"
+                            draggable="false">
+                    </div>
+                    <div class="features-card feature-blue">
+                        <div class="features-card-copy">
+                            <p class="features-card-number">03</p>
+                            <h4 class="features-card-read">できた日が、<br>ひと目で残る</h4>
+                            <p class="features-card-text">取り組んだ日はカレンダーに記録。毎日でなくても、自分が続けてきた流れを見渡せます。</p>
+                        </div>
+                        <img class="show show-up" src="./img/feature03.png" alt="取り組んだ日を確認できるカレンダー画面" draggable="false">
+                    </div>
+                    <div class="features-card feature-purple">
+                        <div class="features-card-copy">
+                            <p class="features-card-number">04</p>
+                            <h4 class="features-card-read">自分のペースが、<br>見えてくる</h4>
+                            <p class="features-card-text">行動した時間や回数、達成した目標を週別に表示。グラフで見える積み重ねが自信に繋がります。</p>
+                        </div>
+                        <img class="show show-up" src="./img/feature04.png" alt="一週間の記録を確認できるレポート画面" draggable="false">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="day">
+
+            <div class="day-inner section-inner">
+                <div class="day-inner-text">
+                    <h2 class="section-title">A DAY WITH HIBI</h2>
+                    <h3 class="section-read">hibiのある1日。</h3>
+                </div>
+
+                <div class="day-card-list">
+                    <div class="day-card show show-up">
+                        <div class="day-card-copy">
+                            <p class="time">08:00</p>
+                            <p class="day-card-read-en">BEFORE GOING OUT</p>
+                            <h4 class="day-card-read">今日のひとつを選ぶ</h4>
+                            <p class="day-card-text">出かける前に、起動画面から今日取り組みたいことを確認。忙しい日は、短い時間でできるものをひとつ選びます。</p>
+                        </div>
+                        <img src="./img/day_01.png" alt="朝に今日の習慣を選ぶ画面" draggable="false">
+                    </div>
+                    <div class="day-card show show-up">
+                        <div class="day-card-copy">
+                            <p class="time">12:30</p>
+                            <p class="day-card-read-en">LUNCH BREAK</p>
+                            <h4 class="day-card-read">できる時間だけ取り組む</h4>
+                            <p class="day-card-text">昼休みに15分本を読む。タイマーで始めれば、記録のために別の操作をする必要はありません。</p>
+                        </div>
+                        <img src="./img/day_02.png" alt="昼休みにタイマーで時間を記録する画面" draggable="false">
+                    </div>
+                    <div class="day-card show show-up">
+                        <div class="day-card-copy">
+                            <p class="time">21:30</p>
+                            <p class="day-card-read-en">END OF THE DAY</p>
+                            <h4 class="day-card-read">できたことを見返す</h4>
+                            <p class="day-card-text">一日の終わりにカレンダーを確認。できなかったことより、今日残せたひとつを次につなげます。</p>
+                        </div>
+                        <img src="./img/day_03.png" alt="夜に取り組んだ日を振り返るカレンダー画面" draggable="false">
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="foryou">
+            <img class="foryou-shape foryou-shape-top" src="./img/shape02.svg" alt="">
+            <img class="foryou-shape foryou-shape-bottom" src="./img/shape03.svg" alt="">
+            <div class="foryou-inner section-inner">
+                <div class="foryou-inner-text">
+                    <h2 class="section-title">FOR YOU</h2>
+                    <h3 class="section-read">こんなあなたに、hibiを。</h3>
+                </div>
+
+                <div class="foryou-box-list">
+                    <div class="foryou-box show">
+                        <img class="foryou-img-01" src="./img/human02.png" alt="指差しながらポイントを伝える人のイラスト">
+                        <p>今日やることを<br>迷わずひとつに決めたい。</p>
+                    </div>
+                    <div class="foryou-box show">
+                        <img class="foryou-img-02" src="./img/human03.png" alt="スマートフォンを片手に活用する人のイラスト">
+                        <p>スマホで手軽に、<br>できたことを記録したい。</p>
+                    </div>
+                    <div class="foryou-box show">
+                        <img class="foryou-img-03" src="./img/human04.png" alt="片手でOKサインをする人のイラスト">
+                        <p>自分に合う方法で、<br>無理なく習慣を続けたい。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="closing">
+            <div class="closing-inner section-inner">
+                <div class="about-inner-text">
+                    <img class="symbol" src="./img/logo-symbol.svg" alt="hibiのマーク" draggable="false">
+                    <h2 class="section-title">SMALL STEPS, EVERY DAY.</h2>
+                    <h3 class="section-read">小さな「やった」を、<br>明日の自分へ。</h3>
+                    <p class="section-text">今日のひとつを選び、終えたら残す。<br>その積み重ねが、やりたいことを少しずつ日々に変えていきます。</p>
+                    <div class="hero-cta">
+                        <a href="#">hibiをはじめる<i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="closing-img show show-up">
+                    <img src="./img/day_01.png" alt="hibiで今日取り組む習慣を選ぶ画面" draggable="false" class="show">
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="footer-inner">
+            <a class="hibi-logo">
+                <img src="./img/logo-symbol.svg" alt="" draggable="false">
+                <img src="./img/white-logo-type.svg" alt="" draggable="false">
+            </a>
+            <p>&copy; hibi. All rights reserved.</p>
+            <p class="footer-note">本サイトはポートフォリオ掲載用に制作した架空サービスのWebサイトです。</p>
+        </div>
+    </footer>
+</body>
+
+<script>
+    let shapes = [
+        { d: "M 279.85 860.34 L 262.314 855.387 L 245.871 847.548 L 231.152 836.82 L 218.472 823.731 L 207.605 809.093 L 198.173 793.486 L 189.816 777.274 L 182.24 760.683 L 175.205 743.854 L 168.523 726.881 L 162.036 709.833 L 155.607 692.763 L 149.116 675.716 L 142.453 658.736 L 135.506 641.87 L 128.171 625.17 L 120.344 608.695 L 112.03 592.459 L 103.222 576.487 L 94.026 560.734 L 84.549 545.149 L 74.894 529.673 L 65.173 514.238 L 55.496 498.776 L 45.995 483.205 L 36.812 467.445 L 28.117 451.411 L 20.112 435.023 L 13.043 418.211 L 7.195 400.938 L 2.888 383.22 L 0.485 365.149 L 0.07 346.921 L 1.469 328.741 L 4.547 310.768 L 9.167 293.128 L 15.205 275.92 L 22.549 259.228 L 31.109 243.125 L 40.806 227.68 L 51.579 212.965 L 63.381 199.062 L 76.171 186.062 L 89.916 174.078 L 104.585 163.246 L 120.093 153.65 L 136.27 145.231 L 152.959 137.876 L 170.026 131.442 L 187.361 125.769 L 204.877 120.682 L 222.508 116.005 L 240.196 111.551 L 257.892 107.126 L 275.541 102.519 L 293.074 97.489 L 310.391 91.762 L 327.348 85.047 L 343.86 77.304 L 359.914 68.647 L 375.669 59.455 L 391.404 50.229 L 407.347 41.368 L 423.592 33.074 L 440.134 25.389 L 456.971 18.385 L 474.316 12.743 L 491.939 8.046 L 509.801 4.362 L 527.852 1.761 L 546.032 0.306 L 564.267 0.055 L 582.477 1.05 L 600.573 3.32 L 618.46 6.875 L 636.045 11.704 L 653.241 17.778 L 669.967 25.048 L 686.153 33.45 L 701.746 42.909 L 716.704 53.343 L 731.001 64.667 L 744.622 76.796 L 757.564 89.647 L 769.83 103.144 L 781.435 117.216 L 792.393 131.796 L 802.725 146.827 L 812.421 162.275 L 821.196 178.263 L 828.983 194.756 L 835.784 211.678 L 841.594 228.966 L 846.398 246.56 L 850.176 264.403 L 852.896 282.437 L 854.521 300.603 L 855.001 318.834 L 854.284 337.057 L 852.307 355.186 L 849.018 373.124 L 844.467 390.784 L 838.65 408.068 L 831.688 424.925 L 823.698 441.319 L 814.794 457.237 L 805.08 472.673 L 794.646 487.633 L 783.575 502.129 L 771.939 516.175 L 759.799 529.787 L 747.209 542.985 L 734.216 555.788 L 720.881 568.233 L 707.261 580.366 L 693.427 592.254 L 679.455 603.981 L 665.429 615.643 L 651.432 627.339 L 637.551 639.173 L 623.868 651.234 L 610.454 663.595 L 597.425 676.359 L 584.81 689.534 L 572.366 702.871 L 559.968 716.25 L 547.51 729.574 L 534.893 742.747 L 522.031 755.68 L 508.848 768.286 L 495.28 780.477 L 481.274 792.161 L 466.79 803.246 L 451.803 813.641 L 436.318 823.279 L 420.352 832.094 L 403.923 840.014 L 387.066 846.977 L 369.814 852.891 L 352.203 857.626 L 334.283 861.005 L 316.137 862.795 L 297.906 862.697 Z" },
+        { d: "M 286.68 861.51 L 268.924 857.994 L 251.8 852.138 L 235.79 843.712 L 221.233 832.958 L 208.117 820.479 L 196.293 806.767 L 185.573 792.171 L 175.725 776.972 L 166.59 761.333 L 158.015 745.38 L 149.878 729.198 L 142.081 712.85 L 134.521 696.39 L 127.122 679.858 L 119.797 663.292 L 112.479 646.723 L 105.114 630.176 L 97.674 613.661 L 90.203 597.161 L 82.752 580.652 L 75.359 564.117 L 68.05 547.544 L 60.916 530.896 L 53.989 514.16 L 47.344 497.311 L 41.064 480.322 L 35.255 463.167 L 30.042 445.822 L 25.557 428.275 L 21.944 410.528 L 19.374 392.602 L 17.993 374.545 L 17.766 356.437 L 18.628 338.347 L 20.574 320.342 L 23.659 302.497 L 27.926 284.898 L 33.352 267.621 L 39.901 250.737 L 47.548 234.321 L 56.295 218.465 L 66.132 203.261 L 77.029 188.798 L 88.957 175.172 L 101.883 162.49 L 115.749 150.844 L 130.453 140.273 L 145.831 130.709 L 161.743 122.061 L 178.071 114.225 L 194.718 107.09 L 211.6 100.53 L 228.647 94.41 L 245.797 88.584 L 262.989 82.881 L 280.165 77.13 L 297.251 71.122 L 314.157 64.624 L 330.833 57.556 L 347.316 50.047 L 363.675 42.273 L 380.056 34.545 L 396.626 27.231 L 413.471 20.577 L 430.598 14.691 L 448.002 9.682 L 465.658 5.65 L 483.523 2.683 L 501.536 0.812 L 519.629 0.027 L 537.736 0.34 L 555.786 1.804 L 573.696 4.483 L 591.378 8.395 L 608.737 13.551 L 625.683 19.935 L 642.135 27.502 L 658.017 36.204 L 673.276 45.956 L 687.876 56.671 L 701.796 68.256 L 715.025 80.624 L 727.563 93.693 L 739.413 107.389 L 750.588 121.641 L 761.115 136.379 L 771.047 151.525 L 780.393 167.038 L 789.096 182.922 L 797.084 199.176 L 804.333 215.773 L 810.831 232.679 L 816.573 249.856 L 821.601 267.255 L 825.942 284.839 L 829.626 302.572 L 832.661 320.427 L 835.008 338.386 L 836.576 356.429 L 837.265 374.527 L 836.985 392.635 L 835.664 410.697 L 833.271 428.648 L 829.812 446.425 L 825.328 463.971 L 819.884 481.244 L 813.544 498.209 L 806.375 514.841 L 798.434 531.118 L 789.779 547.027 L 780.438 562.544 L 770.489 577.678 L 759.966 592.42 L 748.898 606.756 L 737.314 620.678 L 725.243 634.182 L 712.733 647.279 L 699.803 659.961 L 686.45 672.198 L 672.681 683.965 L 658.499 695.23 L 644.029 706.124 L 629.455 716.879 L 614.871 727.62 L 600.255 738.318 L 585.56 748.907 L 570.759 759.347 L 555.807 769.57 L 540.676 779.525 L 525.336 789.156 L 509.762 798.402 L 493.936 807.211 L 477.85 815.533 L 461.517 823.362 L 444.945 830.67 L 428.139 837.423 L 411.108 843.587 L 393.859 849.108 L 376.393 853.9 L 358.719 857.852 L 340.852 860.81 L 322.831 862.591 L 304.728 862.937 Z" },
+        { d: "M 291.53 862.52 L 273.472 860.467 L 255.718 856.588 L 238.561 850.611 L 222.284 842.535 L 207.039 832.644 L 192.884 821.245 L 179.79 808.639 L 167.669 795.092 L 156.417 780.813 L 145.932 765.962 L 136.126 750.653 L 126.928 734.971 L 118.272 718.983 L 110.095 702.746 L 102.342 686.3 L 94.977 669.678 L 87.98 652.897 L 81.354 635.966 L 75.151 618.877 L 69.417 601.624 L 64.171 584.216 L 59.423 566.666 L 55.11 549.004 L 51.228 531.243 L 47.761 513.395 L 44.696 495.475 L 42.03 477.49 L 39.777 459.449 L 37.95 441.36 L 36.559 423.233 L 35.591 405.077 L 35.054 386.904 L 34.936 368.724 L 35.234 350.545 L 36.044 332.383 L 37.589 314.269 L 40.074 296.26 L 43.548 278.416 L 48.028 260.798 L 53.551 243.479 L 60.182 226.553 L 67.947 210.118 L 76.816 194.251 L 86.759 179.033 L 97.754 164.558 L 109.783 150.93 L 122.782 138.224 L 136.621 126.438 L 151.182 115.554 L 166.346 105.528 L 182.018 96.315 L 198.103 87.842 L 214.516 80.022 L 231.179 72.752 L 248.027 65.917 L 264.994 59.385 L 282.02 53.007 L 299.04 46.613 L 316.02 40.113 L 332.988 33.582 L 349.976 27.104 L 367.066 20.902 L 384.343 15.241 L 401.845 10.323 L 419.565 6.265 L 437.479 3.17 L 455.54 1.101 L 473.691 0.097 L 491.869 0.176 L 510.011 1.339 L 528.05 3.584 L 545.912 6.958 L 563.511 11.509 L 580.757 17.255 L 597.553 24.205 L 613.807 32.343 L 629.446 41.609 L 644.404 51.938 L 658.649 63.231 L 672.164 75.388 L 684.951 88.311 L 697.013 101.911 L 708.37 116.107 L 719.033 130.831 L 729.027 146.018 L 738.388 161.602 L 747.166 177.524 L 755.39 193.738 L 763.043 210.229 L 770.115 226.977 L 776.592 243.965 L 782.487 261.164 L 787.888 278.523 L 792.84 296.017 L 797.398 313.618 L 801.632 331.299 L 805.608 349.04 L 809.323 366.837 L 812.663 384.709 L 815.515 402.664 L 817.76 420.706 L 819.29 438.821 L 820.017 456.987 L 819.91 475.166 L 818.925 493.319 L 817.054 511.402 L 814.306 529.373 L 810.682 547.187 L 806.194 564.804 L 800.861 582.184 L 794.702 599.289 L 787.737 616.081 L 779.989 632.527 L 771.459 648.581 L 762.138 664.189 L 752.014 679.289 L 741.053 693.792 L 729.217 707.588 L 716.469 720.546 L 702.781 732.504 L 688.135 743.269 L 672.714 752.894 L 656.782 761.65 L 640.514 769.767 L 624.003 777.377 L 607.313 784.588 L 590.48 791.46 L 573.53 798.035 L 556.474 804.332 L 539.322 810.363 L 522.086 816.148 L 504.77 821.691 L 487.384 827.008 L 469.935 832.117 L 452.437 837.054 L 434.884 841.793 L 417.269 846.297 L 399.582 850.505 L 381.805 854.315 L 363.929 857.628 L 345.945 860.292 L 327.86 862.145 L 309.701 862.981 Z" },
+        { d: "M 293.47 863 L 275.031 862.432 L 256.681 860.552 L 238.561 857.11 L 220.858 851.936 L 203.789 844.954 L 187.546 836.218 L 172.231 825.94 L 157.901 814.326 L 144.541 801.607 L 132.106 787.981 L 120.558 773.594 L 109.868 758.559 L 100.005 742.968 L 90.941 726.898 L 82.661 710.412 L 75.165 693.554 L 68.477 676.36 L 62.638 658.86 L 57.711 641.081 L 53.768 623.059 L 50.782 604.853 L 48.664 586.526 L 47.316 568.125 L 46.623 549.688 L 46.464 531.239 L 46.736 512.79 L 47.321 494.349 L 48.105 475.915 L 48.975 457.484 L 49.813 439.052 L 50.453 420.613 L 50.76 402.165 L 50.744 383.714 L 50.457 365.266 L 50.106 346.818 L 50.097 328.368 L 50.778 309.931 L 52.28 291.543 L 54.658 273.248 L 58.006 255.106 L 62.455 237.203 L 68.088 219.636 L 74.847 202.471 L 82.685 185.771 L 91.605 169.624 L 101.628 154.138 L 112.731 139.406 L 124.833 125.484 L 137.849 112.411 L 151.697 100.223 L 166.28 88.924 L 181.505 78.505 L 197.279 68.938 L 213.512 60.171 L 230.118 52.133 L 247.028 44.754 L 264.171 37.933 L 281.487 31.563 L 298.942 25.583 L 316.524 19.988 L 334.235 14.82 L 352.097 10.198 L 370.126 6.283 L 388.319 3.22 L 406.648 1.129 L 425.069 0.108 L 443.517 0.167 L 461.93 1.294 L 480.248 3.489 L 498.404 6.756 L 516.33 11.113 L 533.947 16.588 L 551.166 23.207 L 567.894 30.983 L 584.026 39.93 L 599.473 50.014 L 614.165 61.168 L 628.06 73.303 L 641.143 86.309 L 653.431 100.069 L 664.941 114.487 L 675.698 129.476 L 685.744 144.95 L 695.095 160.854 L 703.794 177.124 L 711.885 193.706 L 719.404 210.554 L 726.4 227.626 L 732.876 244.903 L 738.875 262.35 L 744.456 279.937 L 749.693 297.628 L 754.669 315.395 L 759.468 333.211 L 764.184 351.049 L 768.926 368.88 L 773.804 386.675 L 778.808 404.434 L 783.801 422.197 L 788.636 440.002 L 793.183 457.884 L 797.303 475.868 L 800.901 493.964 L 803.892 512.17 L 806.197 530.475 L 807.752 548.859 L 808.491 567.294 L 808.358 585.742 L 807.316 604.161 L 805.335 622.504 L 802.415 640.72 L 798.519 658.753 L 793.631 676.542 L 787.715 694.015 L 780.698 711.076 L 772.508 727.605 L 763.03 743.429 L 752.134 758.309 L 739.755 771.979 L 725.841 784.076 L 710.427 794.192 L 693.886 802.347 L 676.629 808.859 L 658.924 814.037 L 640.947 818.19 L 622.823 821.643 L 604.608 824.576 L 586.335 827.134 L 568.028 829.427 L 549.7 831.561 L 531.366 833.628 L 513.031 835.697 L 494.705 837.84 L 476.397 840.13 L 458.117 842.635 L 439.865 845.332 L 421.635 848.179 L 403.417 851.104 L 385.193 853.988 L 366.945 856.716 L 348.654 859.139 L 330.311 861.12 L 311.911 862.484 Z" },
+        { d: "M 301.208 861.74 L 282.352 862.749 L 263.47 862.974 L 244.607 862.159 L 225.849 860.019 L 207.349 856.266 L 189.347 850.597 L 172.075 842.983 L 155.649 833.68 L 140.162 822.886 L 125.671 810.786 L 112.214 797.543 L 99.822 783.3 L 88.521 768.176 L 78.34 752.275 L 69.319 735.69 L 61.509 718.5 L 54.979 700.786 L 49.817 682.625 L 46.133 664.11 L 43.98 645.353 L 43.239 626.488 L 43.735 607.613 L 45.277 588.793 L 47.665 570.062 L 50.699 551.423 L 54.181 532.863 L 57.915 514.352 L 61.695 495.85 L 65.304 477.314 L 68.489 458.7 L 70.956 439.98 L 72.35 421.15 L 72.588 402.27 L 71.75 383.406 L 70.235 364.583 L 68.632 345.767 L 67.433 326.921 L 66.887 308.046 L 67.043 289.163 L 67.904 270.301 L 70.308 251.573 L 73.714 233.001 L 78.17 214.652 L 83.719 196.605 L 90.393 178.943 L 98.214 161.758 L 107.189 145.147 L 117.304 129.205 L 128.53 114.024 L 140.816 99.688 L 154.096 86.268 L 168.29 73.818 L 183.307 62.374 L 199.055 51.957 L 215.436 42.568 L 232.36 34.197 L 249.741 26.818 L 267.498 20.399 L 285.563 14.902 L 303.872 10.284 L 322.372 6.501 L 341.016 3.507 L 359.768 1.283 L 378.614 0.139 L 397.496 0.146 L 416.344 1.269 L 435.095 3.483 L 453.688 6.773 L 472.06 11.134 L 490.143 16.567 L 507.865 23.081 L 525.144 30.691 L 541.889 39.414 L 557.993 49.27 L 573.337 60.27 L 587.868 72.325 L 601.484 85.404 L 614.188 99.372 L 626 114.103 L 636.953 129.484 L 647.09 145.414 L 656.457 161.81 L 665.102 178.598 L 673.068 195.718 L 680.401 213.119 L 687.141 230.759 L 693.331 248.6 L 699.033 266.602 L 704.312 284.733 L 709.256 302.959 L 713.974 321.244 L 718.599 339.553 L 723.257 357.854 L 728.086 376.11 L 733.206 394.287 L 738.721 412.348 L 744.763 430.238 L 751.401 447.917 L 758.284 465.502 L 765.238 483.059 L 772.125 500.643 L 778.809 518.305 L 785.172 536.084 L 791.095 554.015 L 796.466 572.119 L 801.179 590.404 L 805.126 608.87 L 808.212 627.499 L 810.371 646.257 L 811.556 665.102 L 811.698 683.983 L 810.76 702.841 L 808.671 721.607 L 805.33 740.189 L 800.596 758.465 L 794.295 776.259 L 786.209 793.314 L 776.114 809.258 L 763.833 823.537 L 749.337 835.6 L 732.878 844.802 L 715.065 851.016 L 696.573 854.792 L 677.796 856.749 L 658.925 857.396 L 640.044 857.121 L 621.182 856.211 L 602.344 854.89 L 583.524 853.344 L 564.709 851.72 L 545.89 850.153 L 527.057 848.768 L 508.204 847.687 L 489.331 847.034 L 470.448 846.937 L 451.57 847.397 L 432.715 848.445 L 413.893 849.961 L 395.101 851.826 L 376.332 853.914 L 357.574 856.093 L 338.811 858.229 L 320.026 860.168 Z" }
+    ];
+
+    let morph = anime({
+        targets: '#hibi-shape',
+        d: [
+            { value: [shapes[0].d, shapes[1].d] },
+            { value: shapes[2].d },
+            { value: shapes[3].d },
+            { value: shapes[4].d },
+            { value: shapes[3].d },
+            { value: shapes[2].d },
+            { value: shapes[1].d },
+            { value: shapes[0].d }
+        ],
+        duration: 20000,
+        autoplay: true,
+        easing: 'linear',
+        loop: true
+    });
+
+    $(function () {
+        $(".show").on("inview", function (event, isInView) {
+            if (isInView) {
+                $(this).addClass("fade-in");
+            }
+        });
+    });
+</script>
+
+</html>
